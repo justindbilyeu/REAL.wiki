@@ -9,10 +9,20 @@
 
 ### Key Equations:
 
-The Hamiltonian $H_{\text{total}}$ is given by $\bar{\Psi}_R(i \gamma^\mu \partial_\mu - \mathcal{M} + \xi R)\Psi_R + \kappa \bar{\Psi}_R \nabla^2 \Psi_R$
+## Physical Foundations
 
-$$ H_{\text{total}} = \bar{\Psi}_R(i \gamma^\mu \partial_\mu - \mathcal{M} + \xi R)\Psi_R + \kappa \bar{\Psi}_R \nabla^2 \Psi_R $$
+### Quantum Mind Hamiltonian
+$$ 
+H_{\text{total}} = \underbrace{\bar{\Psi}_R(i \gamma^\mu \partial_\mu - \mathcal{M})\Psi_R}_{\text{Free Dirac Field}} 
++ \underbrace{\xi R \bar{\Psi}_R\Psi_R}_{\text{Curvature Coupling}} 
++ \underbrace{\kappa \bar{\Psi}_R \nabla^2 \Psi_R}_{\text{Higher-Order Dynamics}}
+$$
 
-$$ \mathcal{C} = S_{\text{vN}} \cdot \text{Re}(\lambda_{\text{max}}) \cdot \left(\frac{\text{EEG}_\gamma}{\text{EEG}_\gamma^{\text{awake}}}\right) $$
+### Consciousness Quantification
+$$
+\mathcal{C} = \underbrace{S_{\text{vN}}}_{\text{Quantum Complexity}} 
+\times \underbrace{\text{Re}(\lambda_{\text{max}})}_{\text{Dominant Mode}} 
+\times \underbrace{\left(\frac{\text{EEG}_\gamma}{\text{EEG}_\gamma^{\text{awake}}}\right)}_{\text{Gamma Activity Ratio}}
+$$
 
 ---[![Support the Codex](https://img.shields.io/badge/Support--this--work-PayPal-blue)](https://paypal.me/ResGeoEmo)
