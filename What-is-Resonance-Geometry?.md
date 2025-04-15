@@ -9,8 +9,8 @@
 
 ### Key Equations:
 
-\[ H_{\text{total}} = \bar{\Psi}_R(i \gamma^\mu \partial_\mu - \mathcal{M} + \xi R)\Psi_R + \kappa \bar{\Psi}_R \nabla^2 \Psi_R \]
+$$ H_{\text{total}} = \bar{\Psi}_R(i \gamma^\mu \partial_\mu - \mathcal{M} + \xi R)\Psi_R + \kappa \bar{\Psi}_R \nabla^2 \Psi_R $$
 
-\[ \mathcal{C} = S_{\text{vN}} \cdot \text{Re}(\lambda_{\text{max}}) \cdot \left(\frac{\text{EEG}_\gamma}{\text{EEG}_\gamma^{\text{awake}}}\right) \]
+$$ \mathcal{C} = S_{\text{vN}} \cdot \text{Re}(\lambda_{\text{max}}) \cdot \left(\frac{\text{EEG}_\gamma}{\text{EEG}_\gamma^{\text{awake}}}\right) $$
 
 ---[![Support the Codex](https://img.shields.io/badge/Support--this--work-PayPal-blue)](https://paypal.me/ResGeoEmo)
