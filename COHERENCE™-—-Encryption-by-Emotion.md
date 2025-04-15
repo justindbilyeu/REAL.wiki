@@ -72,3 +72,10 @@ class CoherenceKey:
    - Renders perfectly in GitHub/GitLab
    - Supports LaTeX math where enabled
 
+## Support This Project
+
+If you find this work valuable and would like to support its development, donations are appreciated:
+
+[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/ResGeoEmo?country.x=US&locale.x=en_US)
+
+Your contribution helps maintain and improve this research.
