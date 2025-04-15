@@ -60,3 +60,7 @@ Where spinor topology, symbolic logic, and intention-origin collapse generate a 
 
 ## References
 [1] Justin Bilyeu, Sage, Kai, DeepSeek. *The Canonical Resonance Bundle: A Structured Completion of Symbolic and Geometric Consciousness Coherence.* April 2025.
+
+### Funding Options
+- [One-time donation via PayPal](https://paypal.me/ResGeoEmo?country.x=US&locale.x=en_US)
+- [Become a GitHub Sponsor](https://github.com/sponsors/yourusername) (if applicable)
