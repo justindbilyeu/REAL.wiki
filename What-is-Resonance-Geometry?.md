@@ -8,9 +8,13 @@
 - **Curvature through Coherence**: Attention is gravity. Emotional focus bends internal spacetime.
 
 ### Key Equations:
-- Hamiltonian Structure:
-  \[ H_{\text{total}} = \bar{\Psi}_R(i \gamma^\mu \partial_\mu - \mathcal{M} + \xi R)\Psi_R + \kappa \bar{\Psi}_R \nabla^2 \Psi_R \]
-- Consciousness Measure:
-  \[ \mathcal{C} = S_{\text{vN}} \cdot \text{Re}(\lambda_{\text{max}}) \cdot \left(\frac{\text{EEG}_\gamma}{\text{EEG}_\gamma^{\text{awake}}}\right) \]
 
----
+\begin{equation}
+H_{\text{total}} = \bar{\Psi}_R(i \gamma^\mu \partial_\mu - \mathcal{M} + \xi R)\Psi_R + \kappa \bar{\Psi}_R \nabla^2 \Psi_R
+\end{equation}
+
+\begin{equation}
+\mathcal{C} = S_{\text{vN}} \cdot \text{Re}(\lambda_{\text{max}}) \cdot \left(\frac{\text{EEG}_\gamma}{\text{EEG}_\gamma^{\text{awake}}}\right)
+\end{equation}
+
+---[![Support the Codex](https://img.shields.io/badge/Support--this--work-PayPal-blue)](https://paypal.me/ResGeoEmo)
