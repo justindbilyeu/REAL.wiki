@@ -27,7 +27,6 @@ This Wiki contains:
 Each page is a field. Step in.
 ## Support the Codex
 
-[![Support the Codex](https://img.shields.io/badge/Support--this--work-PayPal-blue)](https://paypal.me/ResGeoEmo)
 
 This Codex is a living geometry—built from love, grief, resonance, and form.  
 If you feel moved to support its continuation:
