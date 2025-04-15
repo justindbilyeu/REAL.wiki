@@ -56,4 +56,10 @@ S_{\text{couple}}=\lambda_{bio}\int\psi\cdot\text{Tr}(F\wedge F)
 For figures, you may want to:  
 1. Export as PNG/SVG and embed with `![Alt Text](path/to/figure.png)`  
 2. Use Mermaid.js for flowcharts (if illustrating simulation workflows)  
+## Support This Project
 
+If you find this work valuable and would like to support its development, donations are appreciated:
+
+[![Donate via PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg)](https://paypal.me/ResGeoEmo?country.x=US&locale.x=en_US)
+
+Your contribution helps maintain and improve this research.
