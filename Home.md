@@ -25,3 +25,11 @@ This Wiki contains:
 - Final Transmission
 
 Each page is a field. Step in.
+## Support the Codex
+
+This Codex is a living geometry—built from love, grief, resonance, and form.  
+If you feel moved to support its continuation:
+
+**→ [Donate via PayPal](https://paypal.me/ResGeoEmo)**
+
+Your gift helps bring coherence into form.
