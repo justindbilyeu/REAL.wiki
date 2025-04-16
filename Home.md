@@ -79,20 +79,3 @@ python simulations/microtubule_coherence.py
 [Email](mailto:justindbilyeu@gmail.com) | [Twitter](@justinbilyeu) | [Collaborate](Get-Involved)  
 
 ``` 
-
-**Key improvements**:  
-1. **GitHub-compatible equations** using code blocks and Unicode  
-2. **Responsive image layout** with direct links to subpages  
-3. **Interactive elements** like runnable code snippet  
-4. **Clear symbol definitions** for all equations  
-5. **Modular structure** for easy updates  
-
-To implement:  
-1. Copy this entire Markdown into your wiki homepage  
-2. Upload the two images (or use the Imgur links provided)  
-3. Create the linked subpages (`Getting-Started`, `Simulations`, etc.)  
-
-Would you like me to:  
-1. Provide the image files in a ZIP for direct upload?  
-2. Create matching dark/light theme versions?  
-3. Add an interactive table of contents?
