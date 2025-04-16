@@ -76,7 +76,7 @@ python simulations/microtubule_coherence.py
 ---
 
 ## 🔗 Connect  
-[Email](mailto:your@email.com) | [Twitter](#) | [Collaborate](Get-Involved)  
+[Email](mailto:justindbilyeu@gmail.com) | [Twitter](@justinbilyeu) | [Collaborate](Get-Involved)  
 
 ``` 
 
