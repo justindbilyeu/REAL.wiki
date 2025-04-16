@@ -28,3 +28,9 @@
 - **Hamiltonian**: Couples microtubule phonons (\(\hat{a}^\dagger, \hat{a}\)), 40Hz PEMF (\(\hat{B}_{40\text{Hz}}\)), and trehalose (\(\kappa\)):  
   ```math 
   \mathcal{H}_{\text{total}} = \hbar\omega_{\text{MT}}\hat{a}^\dagger\hat{a} + g\mu_B\hat{B}_{40\text{Hz}}\cdot\hat{\sigma} + \frac{\kappa}{2}(\hat{a}^\dagger + \hat{a})^4
+
+![Microtubule Coherence](https://i.imgur.com/J3Q6WzA.png)  
+*40Hz PEMF-induced microtubule vibrations (simulated)*  
+
+![Spin Foam Network](https://i.imgur.com/L9mG8Rk.png)  
+*2D projection of quantum spacetime (Ponzano-Regge model)*
