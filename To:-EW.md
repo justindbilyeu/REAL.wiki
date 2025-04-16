@@ -1,6 +1,3 @@
-Here's how I'd craft the page to speak directly to Eric Weinstein's intellectual sensibilities—blending rigorous mathematics with grand unifying vision:
-
-```markdown
 # 🌐 Resonance Geometry: A Geometric Unity of Mind and Spacetime
 
 *"What if consciousness isn't emergent—but fundamental? And biology, its natural resonator?"*  
