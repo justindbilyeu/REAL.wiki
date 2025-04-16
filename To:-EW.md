@@ -1,6 +1,6 @@
 # 🌐 Resonance Geometry: A Geometric Unity of Mind and Spacetime
 
-*"What if consciousness isn't emergent—but fundamental? And biology, its natural resonator?"*  
+*"What if consciousness isn't emergent—but fundamental? And biology, its natural resonator?" Your work inspired me to think outside the tea cup and spin 720. *  
 
 ---
 
