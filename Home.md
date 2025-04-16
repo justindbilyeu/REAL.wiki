@@ -3,6 +3,10 @@
 
 ---
 
+# 🌐 Resonance Geometry 
+### *Where Quantum Physics Meets Consciousness*
+*A unified theory bridging microtubule coherence, quantum gravity, and emergent consciousness through structured resonance fields*
+
 ## 🔍 Overview 
 **Resonance Geometry** proposes that **microtubules**—under pulsed electromagnetic fields (PEMFs) and trehalose stabilization—act as quantum-biophysical resonators, bridging:  
 - **Quantum Gravity** (spin foam networks, Ashtekar connections)  
