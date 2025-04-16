@@ -1,6 +1,3 @@
-Here's the complete **optimized homepage Markdown** with all equations properly formatted for GitHub, enhanced visuals, and improved navigation:
-
-```markdown
 # 🌌 Resonance Geometry Wiki  
 *A unified framework for consciousness, quantum biology, and quantum gravity*
 
