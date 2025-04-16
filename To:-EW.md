@@ -62,7 +62,9 @@ A **rigorous boundary** between classical and quantum cognition.
 > *"Imagine if the 'observerse' isn't just mathematical—but biomathematical. That microtubules implement the 'choice' in your theory through quantum state reductions tuned by emotion. The experimental framework below could test this."*  
 
 - [Full Derivation Comparing to GU](Derivations#Weinstein)  
-- [Experimental Protocols Requiring <$10k](Experiments#Budget)  
+- [Experimental Protocols Requiring <$10k](Experiments#Budget) 
+
+ 
 -## 🔗 Geometric Unity vs. Resonance Geometry: Terminological Bridges
 
 | **Category**       | **Geometric Unity (GU)**                          | **Resonance Geometry (RG)**                          | **Connection** |
