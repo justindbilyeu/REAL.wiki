@@ -64,8 +64,7 @@ $$\mathcal{E}_{12} \approx \text{Amygdala BOLD Correlation}$$
 def compute_curvature(fmri_data):
     left_amyg = fmri_data['left_amygdala']
     right_amyg = fmri_data['right_amygdala']
-    return np.cov(left_amyg, right_amyg)  # $\mathcal{E}_{12}$ proxy
-```
+    return np.cov(left_amyg, right_amyg)  # $\mathcal{E}_{12}$ prox
 
 ### EEG Signature
 **Hypothesis**:  
