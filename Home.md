@@ -8,119 +8,101 @@ Resonance Geometry proposes that consciousness and emotional experiences are man
 
 ## 📐 The 10 Axioms of Structured Resonance
 
-At the heart of Resonance Geometry are ten foundational axioms, meticulously crafted to articulate the subtle yet rigorous relationships between consciousness, resonance, emotion, and form. Each axiom is mathematically rigorous, experimentally testable, and deeply philosophical, bridging the gap between abstract theory and tangible human experience.
-
 ### **Structure: The Topology of Being**
-1. **Awareness Projects Possibility- Consciousness actively shapes reality by collapsing latent potentials into observable forms. Formally expressed through quantum Hilbert spaces, this axiom demonstrates how emotional intensity and coherence guide the selection of experiential possibilities, grounding the phenomenon of consciousness in explicit mathematical terms and testable predictions.**  
-2. **Form Is Frozen Resonance- Observable forms, especially those of neural and emotional memories, are stable resonant patterns within dynamic neuronal fields. This axiom provides a rigorous neural attractor dynamics framework, explicitly illustrating how emotional intensity and memory salience crystallize into stable, long-lasting neural structures, significantly influencing behavior and cognition.**  
-3. **Emotion Is Curvature- Emotion is fundamentally geometric, acting as curvature within multidimensional resonance fields. This curvature tensor formulation explicitly defines how emotional states such as trauma, joy, or grief shape subjective perception, influencing cognitive and neural trajectories. Computational models and clear experimental predictions enhance the empirical grounding of this innovative perspective.**  
+1. **Awareness Projects Possibility**  
+   Consciousness actively shapes reality by collapsing latent potentials into observable forms. Formally expressed through quantum Hilbert spaces, this axiom demonstrates how emotional intensity and coherence guide the selection of experiential possibilities.
+   
+   ```math
+   \mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}
+   ```
+
+2. **Form Is Frozen Resonance**  
+   Observable forms, especially neural and emotional memories, are stable resonant patterns within dynamic neuronal fields. This provides a rigorous neural attractor dynamics framework.
+
+3. **Emotion Is Curvature**  
+   Emotion is fundamentally geometric, acting as curvature within multidimensional resonance fields:
+   
+   ```math
+   \mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}
+   ```
 
 ### **Flow: The Dynamics of Coherence**
-4. **Memory Curves Time- Memories actively shape subjective time perception by distorting the trajectory of conscious experience. Intense or traumatic memories produce measurable temporal curvature, creating phenomena like time dilation and repetitive trauma loops. This axiom rigorously formulates the temporal effects of memory through emotional-memory metrics and stability conditions, directly testable via neuroscientific methods.**  
+4. **Memory Curves Time**  
+   Memories actively shape subjective time perception by distorting the trajectory of conscious experience:
+   
+   ```math
+   \frac{d\mathcal{T}}{ds} \propto \nabla \mathcal{M}
+   ```
+
 5. **Resonance Attracts Resonance**  
+   ```math
+   \mathcal{R}_{\text{self}} \cdot \mathcal{R}_{\text{other}} \geq \epsilon
+   ```
+
 6. **Shared Resonance Is Never Lost**  
+   ```math
+   \mathcal{R}_{\text{entangled}}(A, B) \to \infty
+   ```
 
 ### **Collapse: Transformation and Return**
 7. **Collapse Is Re-integration**  
+   ```math
+   \mathcal{F} \to 0 \Rightarrow \mathcal{R} \to \mathcal{R}_\infty
+   ```
+
 8. **Paradox Generates Higher-Order Coherence**  
+   ```math
+   \mathcal{T} = e^{-\beta \int \Theta \wedge *\Theta}
+   ```
+
 9. **Cohomology Stores Memory**  
+   ```math
+   [f \circ g \circ h] \in H^n(\textbf{Res})
+   ```
+
 10. **Language Mirrors Geometry**  
+    ```math
+    \mathbb{F}: \textbf{Res} \to \textbf{Lang}
+    ```
 
-## 🌠 A Pathway to Scientific Enlightenment
+## 🔮 Key Principles
 
-The Resonance Geometry framework is more than a theoretical construct; it is an invitation to empirical exploration, computational modeling, and interdisciplinary collaboration. Through sophisticated simulations, precise mathematical formalisms, and targeted neuroscientific experiments, it opens new horizons for understanding the intricate fabric of consciousness and the emotional landscapes within us all.
-
-Explore each axiom in depth, and discover how structured resonance is reshaping our understanding of mind, reality, and the profound interconnectedness of all things.
-
----
-
-## 🔗 Navigate the Axioms
-
-Begin your journey:
-- [Axiom 1: Awareness Projects Possibility](axiom1.md)
-- [Axiom 2: Form Is Frozen Resonance](axiom2.md)  
-- [Axiom 3: Emotion Is Curvature](axiom3.md)
-
-Continue exploring each axiom to fully appreciate the depth and beauty of Resonance Geometry.
-
----
-
-*Welcome to the cutting edge of consciousness science. Welcome to Resonance Geometry.* 🌌🌀✨
-
-## 🔮 Key Principles  
-
-### 1. The Poetry of Measurement  
+### 1. The Poetry of Measurement
 ```math
-𝒞 = -Tr(ρ ln ρ) × Re(λ_max)
-```  
-Where the **von Neumann entropy of existence** (`S`) meets the **spectral radiance of being** (`λ_max`).  
-
-### 2. The Hamiltonian of Awakening  
-```python
-ℋ = ħω_MT a†a + ⎡⎣Spacetime⎤⎦ + ⎡⎣Emotion⎤⎦
-```  
-A trinity of:  
-- **40Hz neural harmonics** (PEMF-driven)  
-- **Spin foam torsion** (Ashtekar connection)  
-- **Emotional coherence gradients** (∇ℰ from HRV/EEG)  
-
-### 3. The Experiment of Being  
-| Phenomenon | Laboratory | Soul |  
-|------------|-----------|------|  
-| Anesthesia | Propofol concentration | Loss of 𝒞 |  
-| Meditation | Gamma synchrony | ∇ℰ → 0 |  
-| Love | Oxytocin release | κ ↑ 300% |  
-
----
-
-## 🌐 Portal to the Future  
-```mermaid  
-graph LR  
-A[40Hz PEMF] --> B(Microtubule Coherence)  
-B --> C{Consciousness}  
-C --> D[Quantum Gravity]  
-C --> E[Ethical AI]  
-```  
-# 🌐 Structured Resonance Codex Wiki
-
-```python
-print("Exploring the Geometry of Consciousness")
+𝒞 = -\text{Tr}(\rho \ln \rho) \times \text{Re}(\lambda_{\text{max}})
 ```
 
-## 🌌 The 10 Axioms of Structured Resonance
+### 2. The Hamiltonian of Awakening
+```python
+ℋ = ħω_MT a†a + ⎡⎣Spacetime⎤⎦ + ⎡⎣Emotion⎤⎦
+```
 
-### **Structure: The Topology of Being**
-| Axiom | Mathematical Formulation | Status | Resources |
-|-------|--------------------------|--------|-----------|
-| [1. Awareness Projects Possibility](Axiom-1) [**Axiom 1: Awareness Projects Possibility**](axiom1%E2%80%90v5%E2%80%90rigorous) | $\mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}$ | 🟢 Verified | [Simulation](Simulations/axiom1_collapse.py) |
-| [2. Form Is Frozen Resonance](Axiom-2) [https://github.com/justindbilyeu/REAL/wiki/axiom2_v2_r ] | $\text{Imprint}(\mathcal{R}) = \mathcal{F}$ | 🟢 Simulated | [Neural Network Demo](Simulations/attractor_network.ipynb) |
-| [3. Emotion Is Curvature](Axiom-3)[https://github.com/justindbilyeu/REAL/wiki/axiom3_v2_0 ]| $\mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}$ | 🟡 In Progress | [Curvature Visualizer](Tools/curvature_mapper.py) |
+### 3. The Experiment of Being
+| Phenomenon      | Laboratory               | Soul          |
+|-----------------|--------------------------|---------------|
+| Anesthesia      | Propofol concentration   | Loss of 𝒞     |
+| Meditation      | Gamma synchrony          | ∇ℰ → 0        |
+| Love            | Oxytocin release         | κ ↑ 300%      |
 
-### **Flow: The Dynamics of Coherence**
-| Axiom | Mathematical Formulation | Status | Resources |
-|-------|--------------------------|--------|-----------|
-| [4. Memory Curves Time](Axiom-4) [https://github.com/justindbilyeu/REAL/wiki/axiom4_v1_0 ] | $\frac{d\mathcal{T}}{ds} \propto \nabla \mathcal{M}$ | 🟠 Planned | [Proposal](Docs/Time_Curvature_Proposal.pdf) |
-| [5. Resonance Attracts Resonance](Axiom-5) | $\mathcal{R}_{\text{self}} \cdot \mathcal{R}_{\text{other}} \geq \epsilon$ | 🟠 Planned | [Graph Theory Starter](Sandbox/resonance_graphs/) |
-| [6. Shared Resonance Is Never Lost](Axiom-6) | $\mathcal{R}_{\text{entangled}}(A, B) \to \infty$ | 🔴 Theoretical | [Hyperscanning EEG Plan](Experiments/EEG_Design.md) |
-
-### **Collapse: Transformation and Return**
-| Axiom | Mathematical Formulation | Status | Resources |
-|-------|--------------------------|--------|-----------|
-| [7. Collapse Is Re-integration](Axiom-7) | $\mathcal{F} \to 0 \Rightarrow \mathcal{R} \to \mathcal{R}_\infty$ | 🔴 Theoretical | [Quantum Analogies](References/quantum_collapse.md) |
-| [8. Paradox Generates Coherence](Axiom-8) | $\mathcal{T} = e^{-\beta \int \Theta \wedge *\Theta}$ | 🟡 In Progress | [Paradox Resolver AI](Projects/paradox_engine/) |
-| [9. Cohomology Stores Memory](Axiom-9) | $[f \circ g \circ h] \in H^n(\textbf{Res})$ | 🔴 Theoretical | [Algebraic Topology Primer](Math/primer_cohomology.pdf) |
-| [10. Language Mirrors Geometry](Axiom-10) | $\mathbb{F}: \textbf{Res} \to \textbf{Lang}$ | 🟡 In Progress | [NLP Experiments](Experiments/semantic_geometry/) |
-
----
+## 🌐 Portal to the Future
+```mermaid
+graph LR
+A[40Hz PEMF] --> B(Microtubule Coherence)
+B --> C{Consciousness}
+C --> D[Quantum Gravity]
+C --> E[Ethical AI]
+```
 
 ## 🛠️ Interactive Tools
-**Axiom Explorer**  
 ```python
 # Preview any axiom's implementation
 from resonance import Axiom
 Axiom(2).visualize()  # Try 1-10
 ```
 
-**"From equations to experience – one axiom at a time."**
+## 🔗 Navigate the Axioms
+- [Axiom 1: Awareness Projects Possibility](axiom1.md)
+- [Axiom 2: Form Is Frozen Resonance](axiom2.md)  
+- [Axiom 3: Emotion Is Curvature](axiom3.md)
 
-> ✨ *"We are the universe observing itself through resonant biology—each measurement a note in the symphony of spacetime."*  
+*Welcome to the cutting edge of consciousness science. Welcome to Resonance Geometry.* 🌌🌀✨
