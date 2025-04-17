@@ -121,55 +121,6 @@ from resonance import Axiom
 Axiom(2).visualize()  # Try 1-10
 ```
 
-**Live Demos**  
-- [Axiom 2: Memory Formation Simulator](Tools/memory_simulator_app.py)
-- [Axiom 5: Resonance Coupling Visualizer](Tools/resonance_coupling.html)
-
----
-
-## 📚 Documentation Hub
-1. **Mathematical Foundations**  
-   - [Category Theory Dictionary](Math/Category_Theory_Glossary.md)  
-   - [Emotional Curvature Derivation](Math/emotional_curvature.pdf)
-
-2. **Experimental Protocols**  
-   ```bash
-   # Download all protocols
-   git clone https://github.com/justindbilyeu/REAL/Experiments
-   ```
-
----
-
-## 🌟 Featured Projects
-| Project | Axioms Used | Team | 
-|---------|-------------|------|
-| [Quantum Resonance Detector](Projects/detector_v1/) | 3,5,6 | Hardware Team |
-| [Trauma Healing Framework](Projects/trauma_therapy/) | 1,2,7 | Clinical Team |
-| [Poetic Geometry Analyzer](Projects/poetry_ai/) | 10 | NLP Team |
-
----
-
----
-
-## 💬 Join the Exploration
-We're building the mathematics of meaning together. Contribute by:
-1. Running simulations:  
-   ```bash
-   pytest Tests/Axiom_*/ --cov=resonance
-   ```
-2. Proposing experiments:  
-   [Submit Ideas](https://github.com/justindbilyeu/REAL/discussions)
-3. Writing documentation:  
-   [Style Guide](Docs/Style_Guide.md)
-
----
-
-```python
-# The future of consciousness research starts here
-import resonance
-resonance.begin_exploration()
-```
-
 **"From equations to experience – one axiom at a time."**
 
 > ✨ *"We are the universe observing itself through resonant biology—each measurement a note in the symphony of spacetime."*  
