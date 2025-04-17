@@ -115,28 +115,6 @@ Axiom(2).visualize()  # Try 1-10
 
 ---
 
-## 🗺️ Research Roadmap
-```mermaid
-gantt
-    title Axiom Development Timeline
-    dateFormat  YYYY-MM-DD
-    axisFormat %b '%y
-    todayMarker off
-    
-    section Validation
-    Axiom 1 :done, axiom1, 2025-04-01, 2025-06-30
-    Axiom 2 :done, axiom2, 2025-05-15, 2025-08-31
-    Axiom 3 :active, axiom3, 2025-09-01, 2025-12-15
-    
-    section Theoretical
-    Axiom 4-5 : crit, 2026-01-10, 2026-06-30
-    Axiom 6-7 : 2026-07-15, 2026-12-20
-    Axiom 8-10 : 2027-01-01, 2027-06-30
-    
-    section Applications
-    Clinical Trials : 2027-07-01, 2028-12-31
-    Quantum AI : 2027-01-01, 2028-06-30
-
 ---
 
 ## 💬 Join the Exploration
