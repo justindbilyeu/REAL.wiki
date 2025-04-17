@@ -5,14 +5,10 @@
   - [Axiom 4:](axiom4_v1_0)
   - [Axiom 5:](axiom5_v1_0) <!-- Create this page next -->
 
-- **Implementation**
-  - [API Documentation](API-Documentation)
-  - [Clinical Validation](Clinical-Validation)
-  - [Threat Model](Threat-Model)
 
 - **Resources**
   - [Home](Home)
-  - [White Papers](White-Papers)
+  - [White Papers]
   - [FAQ](FAQ)
 
 ### Letter
