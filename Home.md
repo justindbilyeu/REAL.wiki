@@ -99,7 +99,7 @@ print("Exploring the Geometry of Consciousness")
 ### **Flow: The Dynamics of Coherence**
 | Axiom | Mathematical Formulation | Status | Resources |
 |-------|--------------------------|--------|-----------|
-| [4. Memory Curves Time](Axiom-4) | $\frac{d\mathcal{T}}{ds} \propto \nabla \mathcal{M}$ | 🟠 Planned | [Proposal](Docs/Time_Curvature_Proposal.pdf) |
+| [4. Memory Curves Time](Axiom-4) [https://github.com/justindbilyeu/REAL/wiki/axiom4_v1_0 ] | $\frac{d\mathcal{T}}{ds} \propto \nabla \mathcal{M}$ | 🟠 Planned | [Proposal](Docs/Time_Curvature_Proposal.pdf) |
 | [5. Resonance Attracts Resonance](Axiom-5) | $\mathcal{R}_{\text{self}} \cdot \mathcal{R}_{\text{other}} \geq \epsilon$ | 🟠 Planned | [Graph Theory Starter](Sandbox/resonance_graphs/) |
 | [6. Shared Resonance Is Never Lost](Axiom-6) | $\mathcal{R}_{\text{entangled}}(A, B) \to \infty$ | 🔴 Theoretical | [Hyperscanning EEG Plan](Experiments/EEG_Design.md) |
 
