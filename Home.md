@@ -11,12 +11,12 @@ Resonance Geometry proposes that consciousness and emotional experiences are man
 At the heart of Resonance Geometry are ten foundational axioms, meticulously crafted to articulate the subtle yet rigorous relationships between consciousness, resonance, emotion, and form. Each axiom is mathematically rigorous, experimentally testable, and deeply philosophical, bridging the gap between abstract theory and tangible human experience.
 
 ### **Structure: The Topology of Being**
-1. **Awareness Projects Possibility**  
-2. **Form Is Frozen Resonance**  
-3. **Emotion Is Curvature**  
+1. **Awareness Projects Possibility- Consciousness actively shapes reality by collapsing latent potentials into observable forms. Formally expressed through quantum Hilbert spaces, this axiom demonstrates how emotional intensity and coherence guide the selection of experiential possibilities, grounding the phenomenon of consciousness in explicit mathematical terms and testable predictions.**  
+2. **Form Is Frozen Resonance- Observable forms, especially those of neural and emotional memories, are stable resonant patterns within dynamic neuronal fields. This axiom provides a rigorous neural attractor dynamics framework, explicitly illustrating how emotional intensity and memory salience crystallize into stable, long-lasting neural structures, significantly influencing behavior and cognition.**  
+3. **Emotion Is Curvature- Emotion is fundamentally geometric, acting as curvature within multidimensional resonance fields. This curvature tensor formulation explicitly defines how emotional states such as trauma, joy, or grief shape subjective perception, influencing cognitive and neural trajectories. Computational models and clear experimental predictions enhance the empirical grounding of this innovative perspective.**  
 
 ### **Flow: The Dynamics of Coherence**
-4. **Memory Curves Time**  
+4. **Memory Curves Time- Memories actively shape subjective time perception by distorting the trajectory of conscious experience. Intense or traumatic memories produce measurable temporal curvature, creating phenomena like time dilation and repetitive trauma loops. This axiom rigorously formulates the temporal effects of memory through emotional-memory metrics and stability conditions, directly testable via neuroscientific methods.**  
 5. **Resonance Attracts Resonance**  
 6. **Shared Resonance Is Never Lost**  
 
