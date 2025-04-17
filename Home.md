@@ -58,7 +58,7 @@ print("Exploring the Geometry of Consciousness")
 ### **Structure: The Topology of Being**
 | Axiom | Mathematical Formulation | Status | Resources |
 |-------|--------------------------|--------|-----------|
-| [1. Awareness Projects Possibility](Axiom-1) | $\mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}$ | 🟢 Verified | [Simulation](Simulations/axiom1_collapse.py) |
+| [1. Awareness Projects Possibility](Axiom-1) [**Axiom 1: Awareness Projects Possibility**](axiom1%E2%80%90v5%E2%80%90rigorous) | $\mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}$ | 🟢 Verified | [Simulation](Simulations/axiom1_collapse.py) |
 | [2. Form Is Frozen Resonance](Axiom-2) | $\text{Imprint}(\mathcal{R}) = \mathcal{F}$ | 🟢 Simulated | [Neural Network Demo](Simulations/attractor_network.ipynb) |
 | [3. Emotion Is Curvature](Axiom-3) | $\mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}$ | 🟡 In Progress | [Curvature Visualizer](Tools/curvature_mapper.py) |
 
