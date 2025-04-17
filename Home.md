@@ -60,7 +60,7 @@ print("Exploring the Geometry of Consciousness")
 |-------|--------------------------|--------|-----------|
 | [1. Awareness Projects Possibility](Axiom-1) [**Axiom 1: Awareness Projects Possibility**](axiom1%E2%80%90v5%E2%80%90rigorous) | $\mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}$ | 🟢 Verified | [Simulation](Simulations/axiom1_collapse.py) |
 | [2. Form Is Frozen Resonance](Axiom-2) | $\text{Imprint}(\mathcal{R}) = \mathcal{F}$ | 🟢 Simulated | [Neural Network Demo](Simulations/attractor_network.ipynb) |
-| [3. Emotion Is Curvature](Axiom-3) | $\mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}$ | 🟡 In Progress | [Curvature Visualizer](Tools/curvature_mapper.py) |
+| [3. Emotion Is Curvature](Axiom-3)[https://github.com/justindbilyeu/REAL/wiki/axiom3_v2_0 ]| $\mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}$ | 🟡 In Progress | [Curvature Visualizer](Tools/curvature_mapper.py) |
 
 ### **Flow: The Dynamics of Coherence**
 | Axiom | Mathematical Formulation | Status | Resources |
