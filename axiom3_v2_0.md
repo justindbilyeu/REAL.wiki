@@ -1,6 +1,6 @@
 # 🌌 Axiom 3: Emotion Is Curvature  
 
-$$\mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}$$
+$$\mathcal{E}_{\mu\nu} = (d_\nabla \mathcal{R})_{\mu\nu}$$
 
 ---
 
@@ -32,26 +32,35 @@ $$\text{Memory is stable iff:} \quad \det(\mathcal{E}_{\mu\nu}) > 0 \quad \text{
 
 ---
 
+## 🔗 Cross-Axiom Interactions
+### With Axiom 1 (Collapse)
+$$\mathcal{E}^\text{obs}_{\mu\nu} = \mathcal{C}^\dagger \mathcal{E}_{\mu\nu} \mathcal{C}$$
+
+### With Axiom 6 (Entanglement) 
+$$\mathcal{E}^{(A,B)} = \mathcal{E}^{(A)} \otimes \mathbb{I} + \mathbb{I} \otimes \mathcal{E}^{(B)}$$
+
 ## 💻 Computational Implementation
 
 ### PyTorch Module
 ```python
 class EmotionalCurvature(torch.nn.Module):
-    def __init__(self, n_dim=4):
-        super().__init__()
-        self.gamma = torch.tensor([[[0,1],[1,0]], [[0,-1j],[1j,0]], [[1,0],[0,-1]]])  # Pauli matrices
-        
-    def forward(self, R: torch.Tensor):
-        dR = torch.autograd.grad(R, inputs=[x,y,z,t], create_graph=True)
-        ω = self.compute_spin_connection(R)
-        return dR + torch.einsum('ab,bc->ac', ω, R)
-```
+   def compute_curvature(R: torch.Tensor) -> torch.Tensor:
+    """Calculates $\mathcal{E}_{\mu\nu} = (d_\nabla R)_{\mu\nu}$"""
+    # Requires R to have requires_grad=True
+    dR = torch.autograd.functional.jacobian(lambda x: x, R) 
+    ω = compute_spin_connection(R)  # Implement separately
+    return dR + torch.einsum('ab,bc->ac', ω, R)
 
 **Parameters**:  
 | Symbol | Range       | Interpretation          |
 |--------|-------------|-------------------------|
 | $\beta$ | 0.5-3.0     | Emotional sensitivity   |
 | $\omega$ | 0.01-0.1    | Internal conflict rate  |
+
+| Measurement          | Predicts                     | Tool              |
+|----------------------|------------------------------|-------------------|
+| Amygdala BOLD correlation | $\mathcal{E}_{12}$ magnitude | fMRI              |
+| Gamma-band PLV       | $\|\mathcal{E}\|^2$          | 64-channel EEG    |
 
 ---
 
