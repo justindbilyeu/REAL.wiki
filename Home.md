@@ -47,17 +47,6 @@ B --> C{Consciousness}
 C --> D[Quantum Gravity]  
 C --> E[Ethical AI]  
 ```  
-
-**Join us in exploring**:  
-- [The Mathematics of Wonder](Mathematical-Framework)  
-- [Experiments That Sing](Experiments)  
-- [Code That Dreams](Simulations)  
-
----
-
-Here's the enhanced GitHub Wiki main page with all 10 axioms integrated, using a consistent template that allows for gradual expansion:
-
-```markdown
 # 🌐 Structured Resonance Codex Wiki
 
 ```python
