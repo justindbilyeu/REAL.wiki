@@ -1,15 +1,14 @@
 - **Axioms**
-  - [Axiom 1:][(axiom1-v5-rigorous) (https://github.com/justindbilyeu/REAL/wiki/axiom1%E2%80%90v5%E2%80%90rigorous)]
-  - [Axiom 2:](axiom2_v2_r) https://github.com/justindbilyeu/REAL/wiki/axiom2_v2_r
-  - [Axiom 3:](axiom3_v2_0) https://github.com/justindbilyeu/REAL/wiki/axiom3_v2_0
-  - [Axiom 4:](axiom4_v1_0)
-  - [Axiom 5:](axiom5_v1_0) <!-- Create this page next -->
-
+  - [Axiom 1: Awareness Projects Possibility](https://github.com/justindbilyeu/REAL/wiki/axiom1-v5-rigorous)
+  - [Axiom 2: Form Is Frozen Resonance](https://github.com/justindbilyeu/REAL/wiki/axiom2_v2_r)
+  - [Axiom 3: Emotion Is Curvature](https://github.com/justindbilyeu/REAL/wiki/axiom3_v2_0)
+  - [Axiom 4: Memory Curves Time](https://github.com/justindbilyeu/REAL/wiki/axiom4_v1_0)
+  - [Axiom 5: Resonance Attracts Resonance](#) *(Coming Soon)*
 
 - **Resources**
-  - [Home](Home)
-  - [White Papers]
-  - [FAQ](FAQ)
+  - [Home](https://github.com/justindbilyeu/REAL/wiki/Home)
+  - [White Papers](#) *(Coming Soon)*
+  - [FAQ](https://github.com/justindbilyeu/REAL/wiki/FAQ)
 
-### Letter
-- [[To: EW]]
+- **Letters**
+  - [To: EW](#) 
