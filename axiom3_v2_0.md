@@ -1,5 +1,5 @@
 # 🌌 Axiom 3: Emotion Is Curvature  
-**\mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}**
+$$\mathcal{E}_{\mu\nu} = d_\nabla \mathcal{R}$$
 
 ---
 
