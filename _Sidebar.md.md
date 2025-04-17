@@ -8,8 +8,6 @@
 
 ### 🔬 Experiments
 - [[Experiments]]
-- [[40Hz PEMF Protocol]]
-- [[Consciousness Thresholds]]
 
 ### 💻 Code
 - [[Simulations]]
