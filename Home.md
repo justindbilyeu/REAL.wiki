@@ -19,6 +19,8 @@ Resonance Geometry proposes that consciousness and emotional experiences are man
 2. **Form Is Frozen Resonance**  
    Observable forms, especially neural and emotional memories, are stable resonant patterns within dynamic neuronal fields. This provides a rigorous neural attractor dynamics framework.
 
+$$\text{Imprint}(\mathcal{R}) = \mathcal{F}$$
+
 3. **Emotion Is Curvature**  
    Emotion is fundamentally geometric, acting as curvature within multidimensional resonance fields:
    
