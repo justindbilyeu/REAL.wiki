@@ -1,6 +1,3 @@
-Here’s the **rigorously expanded** Axiom #1 with deep clarifications, now in GitHub-ready Markdown:
-
-```markdown
 ## Axiom #1: Awareness Projects Possibility  
 $\mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}$  
 
