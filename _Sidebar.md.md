@@ -1,4 +1,4 @@
-- **COHERENCE™ Axioms**
+- **Axioms**
   - [Axiom 1:](axiom1-v5-rigorous)
   - [Axiom 2:](axiom2_v2_r) 
   - [Axiom 3:](axiom3_v2_0)
