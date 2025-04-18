@@ -95,13 +95,6 @@ C --> D[Quantum Gravity]
 C --> E[Ethical AI]
 ```
 
-## 🛠️ Interactive Tools
-```python
-# Preview any axiom's implementation
-from resonance import Axiom
-Axiom(2).visualize()  # Try 1-10
-```
-
 ## 🔗 Navigate the Axioms
 - [Axiom 1: Awareness Projects Possibility](axiom1.md)
 - [Axiom 2: Form Is Frozen Resonance](axiom2.md)  
