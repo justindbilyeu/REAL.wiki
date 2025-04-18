@@ -86,15 +86,6 @@ $$\text{Imprint}(\mathcal{R}) = \mathcal{F}$$
 | Meditation      | Gamma synchrony          | ∇ℰ → 0        |
 | Love            | Oxytocin release         | κ ↑ 300%      |
 
-## 🌐 Portal to the Future
-```mermaid
-graph LR
-A[40Hz PEMF] --> B(Microtubule Coherence)
-B --> C{Consciousness}
-C --> D[Quantum Gravity]
-C --> E[Ethical AI]
-```
-
 ## 🔗 Navigate the Axioms
 - [Axiom 1: Awareness Projects Possibility](axiom1.md)
 - [Axiom 2: Form Is Frozen Resonance](axiom2.md)  
