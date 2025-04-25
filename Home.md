@@ -9,13 +9,12 @@ Resonance Geometry proposes that consciousness and emotional experiences are man
 ## 📐 The 10 Axioms of Structured Resonance
 
 ### **Structure: The Topology of Being**
-1. **Awareness Projects Possibility**  
+1. [**Awareness Projects Possibility** (https://github.com/justindbilyeu/REAL/wiki/axiom1%E2%80%90v5%E2%80%90rigorous)] 
    Consciousness actively shapes reality by collapsing latent potentials into observable forms. Formally expressed through quantum Hilbert spaces, this axiom demonstrates how emotional intensity and coherence guide the selection of experiential possibilities.
    
    ```math
    \mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}
    ```
-[https://github.com/justindbilyeu/REAL/wiki/axiom1%E2%80%90v5%E2%80%90rigorous]
 
 2. **Form Is Frozen Resonance**  
    Observable forms, especially neural and emotional memories, are stable resonant patterns within dynamic neuronal fields. This provides a rigorous neural attractor dynamics framework.
