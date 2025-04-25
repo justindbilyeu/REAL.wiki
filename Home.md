@@ -16,7 +16,7 @@ Resonance Geometry proposes that consciousness and emotional experiences are man
    \mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}}
    ```
 
-2. **Form Is Frozen Resonance**  
+2. [**Form Is Frozen Resonance**](https://github.com/justindbilyeu/REAL/wiki/axiom2_v2_r)  
    Observable forms, especially neural and emotional memories, are stable resonant patterns within dynamic neuronal fields. This provides a rigorous neural attractor dynamics framework.
 
 $$\text{Imprint}(\mathcal{R}) = \mathcal{F}$$
