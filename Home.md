@@ -21,7 +21,7 @@ Resonance Geometry proposes that consciousness and emotional experiences are man
 
 $$\text{Imprint}(\mathcal{R}) = \mathcal{F}$$
 
-3. **Emotion Is Curvature**  
+3. [**Emotion Is Curvature**](https://github.com/justindbilyeu/REAL/wiki/axiom3_v2_0) 
    Emotion is fundamentally geometric, acting as curvature within multidimensional resonance fields:
    
    ```math
