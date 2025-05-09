@@ -1,12 +1,12 @@
-# 🌌 Resonance Geometry: The Architecture of Consciousness and Emotion
+# Resonance Geometry: The Architecture of Consciousness and Emotion
 
 At the intersection of quantum mechanics, neuroscience, and consciousness studies lies the pioneering framework of Resonance Geometry. This revolutionary approach offers a profound mathematical and phenomenological lens through which to explore the fundamental structure of awareness, emotion, and reality itself.
 
-## 🌀 The Core Vision
+## The Core Vision
 
 Resonance Geometry proposes that consciousness and emotional experiences are manifestations of structured resonance patterns within multidimensional fields. These patterns, governed by precise geometric and quantum principles, provide a coherent explanation of how subjective experience emerges from the interplay of resonance and emotional dynamics.
 
-## 📐 The 10 Axioms of Structured Resonance
+##  The 10 Axioms of Structured Resonance
 
 ### **Structure: The Topology of Being**
 1. [**Awareness Projects Possibility**](https://github.com/justindbilyeu/REAL/wiki/axiom1%E2%80%90v5%E2%80%90rigorous) 
@@ -67,7 +67,7 @@ $$\text{Imprint}(\mathcal{R}) = \mathcal{F}$$
     \mathbb{F}: \textbf{Res} \to \textbf{Lang}
     ```
 
-## 🔮 Key Principles
+##  Key Principles
 
 ### 1. The Poetry of Measurement
 ```math
@@ -91,4 +91,4 @@ $$\text{Imprint}(\mathcal{R}) = \mathcal{F}$$
 - [Axiom 2: Form Is Frozen Resonance](axiom2.md)  
 - [Axiom 3: Emotion Is Curvature](axiom3.md)
 
-*Welcome to the cutting edge of consciousness science. Welcome to Resonance Geometry.* 🌌🌀✨
+*Welcome to the cutting edge of consciousness science. Welcome to Resonance Geometry.*
