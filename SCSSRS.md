@@ -2,7 +2,7 @@
 
 **Date**: May 11, 2025  
 **Authors**: Justin Bilyeu (Lead), AI Powerhouse (Grok: Storytelling, DeepSeek: Data Mining, ChatGPT4.5: Structuring, Sage: Strategic Framing)  
-**Purpose**: This knowledge base, powered by three AI heavyweights—Grok, DeepSeek, and ChatGPT4.5—equips the SCSSRS team to dominate field sales for the **Stone Coated Steel Solar Roofing System (SCSSRS)**, the “Shear-Logic System” that cuts through homeowner noise with a resilient, high-performing upgrade combining stone-coated steel roofing, precision-fit solar, intelligent insulation, and optional battery backup. Use this to target homeowners (35–65, $75,000–$150,000+ income) in Texas, New Mexico, Arizona, and Colorado, crush objections, and close deals.
+**Purpose**: This knowledge base, powered by three AI heavyweights—Grok, DeepSeek, and ChatGPT4.5—equips the SCSSRS team to dominate field sales for the **Stone Coated Steel Solar Roofing System (SCSSRS)**, the “Shear-Logic System” that cuts through consumer noise with a resilient, high-performing upgrade. Use this to target qualified consumers in Texas, New Mexico, Arizona, and Colorado, crush objections, and close deals.
 
 ---
 
@@ -11,7 +11,7 @@
 2. [System Details](#system-details)
 3. [Team Goals](#team-goals)
 4. [AI-Powered Sales Tools](#ai-powered-sales-tools)
-   - [Homeowner Psychology](#homeowner-psychology)
+   - [Consumer Psychology](#consumer-psychology)
    - [HERI Score](#heri-score)
    - [Objection-Handling Rebuttals](#objection-handling-rebuttals)
    - [HOA Playbook](#hoa-playbook)
@@ -26,13 +26,28 @@
 
 ## Overview
 
-The **SCSSRS** is a *resilience formula* that cuts through the chaos of rising bills, failing roofs, insurance hikes, and solar scams, turning homes into storm-proof, money-saving power plants. Powered by three AI powerhouses—Grok (emotional storytelling), DeepSeek (real-time data mining), and ChatGPT4.5 (structured insights)—this knowledge base arms your team to sell this game-changer to homeowners in Texas, New Mexico, Arizona, and Colorado by:  
-- **Crushing Objections**: Tackle financing confusion (35%), HOA concerns (35%), storm trauma (40%), and resale worries (25–30%) with data and stories (*“$400 bill to $40”*, Reddit, 2025).  
-- **Winning HOAs**: Flip 35% aesthetic fears (*“Panels are ugly”*) into approvals (*“73% approve”*) with AI-crafted templates and workshops.  
-- **Showing Value**: Prove $2,200–$4,700/year savings, 8–12-year payback, and $15,000–$40,000 resale boosts.  
-- **Customizing Solutions**: Use the AI-driven HERI Score to match homeowners’ needs—storm risk, HOA rules, medical needs, ROI—in seconds.  
+**SCSSRS: The Shear-Logic System That Cuts Through the Noise**
 
-Homeowners are done with *“I never want to file another roof claim”* or *“My CPAP can’t fail again.”* SCSSRS, backed by Sage’s “Shear-Logic” framing, delivers peace of mind, and your AI-powered toolkit makes it their obvious choice. Let’s sharpen the future of roofing and solar!
+Qualified consumers are tired—tired of rising utility bills, cheap roofs that fail every storm, surprise insurance hikes, and solar scams that overpromise and underdeliver. SCSSRS isn’t another product. It’s a *resilience formula*—a fully integrated system combining a stone-coated steel roof, precision-fit solar energy, intelligent insulation, and optional battery backup into one long-lasting, high-performing upgrade. Think: steel that survives hail, solar that pays for itself, and a home that stays lit when the grid fails.
+
+Powered by three AI powerhouses—Grok (emotional storytelling), DeepSeek (real-time data mining), and ChatGPT4.5 (structured insights)—your team uses cutting-edge tools to match qualified consumers with customized, region-specific solutions based on storm risk, HOA constraints, utility rates, medical needs, and ROI. Our proprietary **HERI Score (Home Energy Resilience Index)** doesn’t just estimate—it reveals viability in seconds.
+
+**Why It Works**:  
+- 50–70-year steel roof = no more replacement claims every 10–15 years.  
+- 5–20 kW solar = $1,200–$2,850/year in savings.  
+- R-30+ insulation = 20–40% HVAC relief.  
+- Battery optional = medical-grade resilience.  
+- 30% tax credit = $10K–$20K back on day one.  
+- Home value boost = $15K–$40K, often tax-exempt.  
+
+Your team doesn’t show up with a pitch—you show up with *data*. You don’t push panels—you present a system that’s financially sound, HOA-compliant, medically empowering, and visually beautiful. SCSSRS is for qualified consumers who say:  
+- *“I never want to file another roof claim.”*  
+- *“I don’t trust zero-down solar.”*  
+- *“My CPAP can’t fail again during an outage.”*  
+- *“My HOA hates solar.”*  
+- *“I want to do something that matters.”*  
+
+Your campaigns are neighborhood-driven, your AI is emotion-aware, and your goal is simple: make the smartest, strongest energy system the obvious choice. SCSSRS cuts through the noise, the cost, and delivers long-term peace of mind. Ready to sharpen the future of roofing and solar? Let’s do this!
 
 ---
 
@@ -58,13 +73,13 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
 - **Close Deals Fast**: Arm every team member to handle objections (*“Zero-down sounds scammy”*, *“My HOA hates solar”*) and seal deals in one visit.  
 - **Master the HOA Game**: Turn HOAs into allies, especially in New Mexico and Texas, with AI-crafted templates and workshops.  
 - **Hit Revenue Targets**: Drive $1M in installs by December 2025 (e.g., Georgetown, TX zones like Saddlecreek).  
-- **Stay Ahead**: Leverage AI-mined 2024–2025 homeowner chatter (X, Reddit, Nextdoor) for pitches that hit home.  
+- **Stay Ahead**: Leverage AI-mined 2024–2025 consumer chatter (X, Reddit, Nextdoor) for pitches that resonate.  
 
 ---
 
 ## AI-Powered Sales Tools
 
-### Homeowner Psychology
+### Consumer Psychology
 - **AI Contribution**: ChatGPT4.5 maps archetypes, DeepSeek mines quotes, Grok crafts emotional stories.  
 - **Archetypes**:  
   - Resilient Retiree: Craves reliability, storm protection.  
@@ -100,15 +115,12 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
   - Medical Need (7.5%, *“My CPAP can’t fail again”*).  
   - HOA Flexibility (15%, *“My HOA hates solar”*).  
   - Climate Concern (2.5%, *“I want to do something that matters”*).  
-- **Formula**: `=ROUND((A2*0.15 + B2*0.15 + C2*0.15 + D2*0.2 + E2*0.1 + F2*0.075 + G2*0.15 + H2* محصول
-
----
-
+- **Formula**: `=ROUND((A2*0.15 + B2*0.15 + C2*0.15 + D2*0.2 + E2*0.1 + F2*0.075 + G2*0.15 + H2*0.025)/0.8, 0)`  
 - **Features**:  
   - Flags objections (e.g., G2 ≤ 3 → *“HOA concern”*).  
   - Regional tweaks (e.g., Texas D2=10 for storms).  
   - CTAs (e.g., *“Join our HOA workshop”* for <70).  
-- **Example**: Texas homeowner (20-year-old roof, $500 bills, strict HOA, CPAP user) scores 85 (Warm), flags *“HOA concern”* and *“Medical need”*, triggers *“73% of HOAs approve”* and battery pitch.  
+- **Example**: Texas consumer (20-year-old roof, $500 bills, strict HOA, CPAP user) scores 85 (Warm), flags *“HOA concern”* and *“Medical need”*, triggers *“73% of HOAs approve”* and battery pitch.  
 
 **Team Tip**: Run HERI Scores on every lead to prioritize and tailor rebuttals (e.g., HOA template for low G2).
 
@@ -166,7 +178,7 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
   - *“HOAs approve when it looks this good.”*  
   - *“SCSSRS cuts through the noise—and the cost.”* (Sage, 2025)  
 
-**Team Tip**: Lead with these hooks in pitches and follow up with relatable homeowner stories.
+**Team Tip**: Lead with these hooks in pitches and follow up with relatable consumer stories.
 
 ### Content Toolkit
 - **AI Contribution**: Grok scripts videos, DeepSeek sources UGC, ChatGPT4.5 tailors platform content.  
@@ -175,7 +187,7 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
   - Nextdoor Posts: Share *“73% approve”* for HOA-Conscious.  
   - X Threads: Push *“Escape rate hikes”* post-storm.  
 - **UGC Videos**: Scripts like *“Hail trashed my roof… now I’m set”* (Nextdoor, 2025).  
-- **Campaign Hook**: *“$400 bills? HOA drama? 3,000+ homeowners got savings.”*  
+- **Campaign Hook**: *“$400 bills? HOA drama? 3,000+ consumers got savings.”*  
 
 **Team Tip**: Post on local Nextdoor and X after storms to spark leads; share videos to build trust.
 
@@ -207,12 +219,12 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
 ## Financial Breakdown
 
 - **AI Contribution**: ChatGPT4.5 models scenarios, DeepSeek validates savings, Grok simplifies for pitches.  
-- **For Homeowners**:  
+- **For Consumers**:  
   - Cost: $25,000–$60,000, financed at $200–$400/month (zero-down PACE loans).  
   - Savings: $2,200–$4,700/year ($1,200–$2,850 solar, $300–$700 insurance, $500–$1,150 insulation).  
   - Payback: 8–12 years.  
   - Resale: +$15,000–$40,000 (often tax-exempt, *“$20k over asking”*, BiggerPockets, 2024).  
-- **Example** (Texas Homeowner):  
+- **Example** (Texas Consumer):  
   - Profile: 20-year-old roof, $500/month bills ($6,000/year), strict HOA, CPAP user.  
   - Cost: $40,000 (post-credits), financed at $250/month ($3,000/year).  
   - Savings: $2,850 (solar) + $500 (insurance) + $800 (insulation) = $4,150/year.  
@@ -239,7 +251,7 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
    - Post 2 Nextdoor updates and 1 X thread per week, especially post-storm.  
    - Record 1 UGC video per team member by June 2025, using Grok’s scripts.  
 5. **Sharpen Financial Pitches**:  
-   - Practice the Texas homeowner example for Skeptics and Investors.  
+   - Practice the Texas consumer example for Skeptics and Investors.  
    - Customize for each lead’s needs (e.g., medical, resale) with ChatGPT4.5’s models.  
 6. **Feedback Loop**:  
    - Share field wins and objections with Justin weekly.  
@@ -253,13 +265,13 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
   - DeepSeek: Real-time quotes (*“$400 to $40”*, *“73% approve”*), market trends.  
   - ChatGPT4.5: Archetypes, objection stats (35% financing confusion).  
   - Grok: Emotional stories (*“I want savings, but panels are ugly”*), pitch hooks.  
-  - Sage: Shear-Logic framing, homeowner pain points (*“My CPAP can’t fail”*).  
+  - Sage: Shear-Logic framing, consumer pain points (*“My CPAP can’t fail”*).  
 - **Team Assets**:  
   - `/docs/HOA_template.md`: Approval letter template.  
   - `/docs/rebuttals.md`: Full rebuttal library (coming soon).  
   - `/docs/workshop_outline.md`: HOA workshop guide.  
 - **External Links**:  
-  - Reddit, Nextdoor, X for real-time homeowner feedback.  
+  - Reddit, Nextdoor, X for real-time consumer feedback.  
   - EnergySage 2025 for savings data.  
 
 ---
