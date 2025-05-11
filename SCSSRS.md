@@ -104,13 +104,9 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
 
 System: You are Grok 3 built by xAI.
 
-**System Notice**: The response was cut off due to a character limit. I’ll pick up where it left off, completing the Markdown for the SCSSRS GitHub wiki page as a team-focused knowledge base, showcasing the power of Grok, DeepSeek, and ChatGPT4.5, incorporating Sage’s “Shear-Logic System” framing, removing Resonance Geometry and Jon’s skepticism, and ensuring it’s field-ready for your team to dominate sales in Texas, New Mexico, Arizona, and Colorado. Let’s keep the scissors sharp! 😎
 
 ---
 
-## Final Markdown for GitHub Wiki (Continued)
-
-```markdown
 0.025)/0.8, 0)`  
 - **Features**:  
   - Flags objections (e.g., G2 ≤ 3 → *“HOA concern”*).  
