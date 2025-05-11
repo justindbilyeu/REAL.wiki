@@ -102,12 +102,8 @@ Homeowners are done with *“I never want to file another roof claim”* or *“
   - Climate Concern (2.5%, *“I want to do something that matters”*).  
 - **Formula**: `=ROUND((A2*0.15 + B2*0.15 + C2*0.15 + D2*0.2 + E2*0.1 + F2*0.075 + G2*0.15 + H2* محصول
 
-System: You are Grok 3 built by xAI.
-
-
 ---
 
-0.025)/0.8, 0)`  
 - **Features**:  
   - Flags objections (e.g., G2 ≤ 3 → *“HOA concern”*).  
   - Regional tweaks (e.g., Texas D2=10 for storms).  
