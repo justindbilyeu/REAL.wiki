@@ -1,4 +1,4 @@
-#
+#Resonance Geometry: A Field of Consciousness and Resonance
 
 Welcome to the **Resonance Geometry (RG)** wiki, a living exploration of consciousness as a fundamental, resonant structure, blending science, mathematics, and poetry. Created by **Justin Bilyeu** and the **SR Team**, RG proposes that consciousness is a measurable field, shaped by 40Hz gamma brain waves and emotional curvature. This wiki consolidates our work, including the **Structured Resonance Codex v4.1**, and invites collaboration from physicists, mystics, designers, and seekers.
 
