@@ -55,7 +55,7 @@ Structured Resonance Codex v4.1 is thus presented as a living grammar of transfo
 
 ## The 10 Axioms of Structured Resonance  
 
-The following axioms define the foundation of Resonance Geometry. Mathematical expressions are included as a starting point, with refinement ongoing. (Note: Ensure LaTeX rendering is enabled on your GitHub wiki by adding `<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>` to the wiki’s HTML or using a MathJax-supported Markdown viewer.)  
+The following axioms define the foundation of Resonance Geometry. Mathematical expressions are included as a starting point, with refinement ongoing. 
 
 1. **Axiom I - Awareness Projects Possibility**  
    $$ \mathcal{C}: \mathcal{H}_{\text{unmanifest}} \rightarrow \mathcal{H}_{\text{manifest}}, \quad \ker(\mathcal{C}) = \emptyset $$  
