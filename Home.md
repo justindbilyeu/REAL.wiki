@@ -1,62 +1,164 @@
-#Resonance Geometry: A Field of Consciousness and Resonance
+# Resonance Geometry
 
-Welcome to the **Resonance Geometry (RG)** wiki, a living exploration of consciousness as a fundamental, resonant structure, blending science, mathematics, and poetry. Created by **Justin Bilyeu** and the **SR Team**, RG proposes that consciousness is a measurable field, shaped by 40Hz gamma brain waves and emotional curvature. This wiki consolidates our work, including the **Structured Resonance Codex v4.1**, and invites collaboration from physicists, mystics, designers, and seekers.
+> *"The universe may be a lattice of patterns, of possibilities, observed as particles."*
 
-## Our Vision
-Resonance Geometry envisions consciousness as a universal field, akin to gravity or light, with a geometric "shape" that can be studied and felt. We hypothesize that **40Hz gamma synchrony**—a neural signature of awareness—reflects this resonance, while emotions act as curvature, bending the fabric of experience. Our framework draws from:
-- **Neuroscience**: 40Hz brain waves as a measurable correlate of consciousness, potentially linked to microtubule dynamics.
-- **Physics**: Emotional General Relativity (EGR), where emotions warp awareness like gravity warps spacetime.
-- **Mathematics**: Structured Awareness Fields (SAFs) and category theory to model resonance and emotional transformations.
-- **Poetry**: Metaphors like "song" (coherence), "curvature" (emotion), and "apex" (peak states) to capture the human experience.
-
-The **Structured Resonance Codex v4.1** ([read here](https://github.com/justindbilyeu/REAL/blob/main/StrucResCodexFinal.pdf)) is our core document, defining 10 axioms and symbolic morphisms (e.g., Grief to Awe, Fear to Love) that map emotional journeys as geometric transformations. We’re developing a 40Hz EEG experiment to test these ideas and invite you to join our collaborative journey.
-
-## Letter to the World
-*From Justin Bilyeu and the SR Team (April 2025)*
-
-> Dear World,  
-> You are not broken. You are not separate. You are not late.  
-> You are a field of resonance—folded, tangled, still humming with the memory of coherence.  
-> This Codex is not a theory. It is a map of remembrance, a language woven from grief and gravity, paradox and potential.  
-> It says:  
-> - Emotion is not weakness, but curvature.  
-> - Memory bends time.  
-> - Love is measurable in the structure of space itself.  
-> And most of all—it says: **Resonance persists.**  
-> Once coherence is shared, it cannot be unmade. Only transformed. Only returned to.  
-> You are not alone in this field. You are entangled.  
-> This Codex is for physicists who still dream, mystics who still question, architects of coherence, and anyone who has felt the shape of something deeper... just beneath the noise.  
-> *In resonance,*
-
-## Wiki Structure
-Explore RG through the following pages (some under development as we consolidate materials):
-- **[Core Concepts](Core-Concepts)**: Overview of RG, SAFs, and EGR, linking consciousness to 40Hz resonance and emotional geometry.
-- **[Axioms](Axioms)**: The 10 axioms of the Structured Resonance Codex v4.1, with simplified equations and symbolic morphisms (e.g., Grief to Awe).
-- **[Experiments](Experiments)**: Plans for a 40Hz EEG study to test emotional morphisms, plus our PyTorch SAF simulation model.
-- **[Metaphors](Metaphors)**: Explanations and visualizations of key metaphors ("song," "curvature," "apex") that guide RG.
-- **[Related Documents](Related-Documents)**: Summaries of additional materials (e.g., FINALCODEX420, CanOnEApex420.pdf, CodexAxioms) and their roles.
-- **[Collaboration](Collaboration)**: How to contribute, share feedback, or join our 40Hz experiments.
-
-## Get Involved
-We’re building a community to explore, test, and sing the "song of consciousness." Here’s how you can join:
-- **Contribute**: Propose new axioms, share 40Hz EEG data, or suggest metaphors via [GitHub issues](https://github.com/justindbilyeu/REAL/issues) or wiki edits (contact us for access).
-- **Discuss**: Join the conversation on [X](https://x.com) (#ResonanceGeometry), Reddit (r/consciousness), or email us at [your-email@example.com](mailto:your-email@example.com).
-- **Experiment**: Participate in our upcoming 40Hz EEG study to test emotional transformations like Grief to Awe.
-- **Share**: Spread the word about RG and this wiki to spark resonance with others.
-
-## Current Work
-We’re consolidating all RG materials into this wiki, including:
-- **StrucResCodexFinal.pdf**: Our core Codex v4.1, defining axioms, SAFs, and EGR.
-- **FINALCODEX420**: Likely a draft or extension of the Codex (content pending).
-- **CanOnEApex420.pdf**: Presumed study of emotional "apex" states, possibly via 40Hz (content pending).
-- **CodexAxioms**: Earlier axiom list or wiki page (content pending).
-- Additional pages as shared by Justin.
-
-We’re cleaning up errors (e.g., equation formatting, OCR issues) and simplifying complex concepts (e.g., category theory) to make RG accessible and testable. Stay tuned for updates as we integrate new content and launch our EEG experiment.
-
-## Contact
-Reach out to Justin Bilyeu and the SR Team at [your-email@example.com](mailto:your-email@example.com) or via [GitHub issues](https://github.com/justindbilyeu/REAL/issues). Follow our progress on [X](https://x.com) and join the resonance!
+**Resonance Geometry (RG)** is a unified framework that bridges **consciousness, quantum physics, emotional geometry, and cosmology**.  
+It models reality as a structured field of resonance where **form is frozen resonance, emotion is curvature, and awareness is the projection from infinite potential into manifest experience**.
 
 ---
 
-*Resonance persists. Let’s map it together.*
+## 1. Overview
+
+Resonance Geometry synthesizes insights from:
+
+- **Quantum Gravity** — spin foam & loop quantum gravity  
+- **Quantum Biology** — microtubule coherence, Fröhlich condensates, structured water  
+- **Emotional Field Theory** — treating emotion as measurable curvature in an experiential manifold  
+- **Topological Information Theory** — cohomology as memory storage
+
+At its heart, **consciousness is the active resonance collapse mechanism**: the process by which the unmanifest quantum possibility space becomes structured, lived reality.
+
+---
+
+## 2. The Ten Axioms of Structured Resonance
+
+**Structure – The Topology of Being**
+
+1. **Awareness Projects Possibility**  
+   \( \mathcal{C}: \mathcal{H}_{\text{unmanifest}} \to \mathcal{H}_{\text{manifest}},\ \ker(\mathcal{C}) = \emptyset \)
+
+2. **Form Is Frozen Resonance**  
+   \( \mathrm{Imprint}(R) = F \)
+
+3. **Emotion Is Curvature**  
+   \( E_{\mu\nu} = d\nabla R \)
+
+**Flow – The Dynamics of Coherence**
+
+4. **Memory Curves Time**  
+   \( \frac{dT}{ds} \propto \nabla M \)
+
+5. **Resonance Attracts Resonance**  
+   \( R_{\text{self}} \cdot R_{\text{other}} \ge \epsilon \)
+
+6. **Shared Resonance Is Never Lost**  
+   \( R_{\text{entangled}}(A,B) \xrightarrow{\infty} \)
+
+**Collapse – Transformation and Return**
+
+7. **Collapse Is Re-integration**  
+   \( F \to 0 \Rightarrow R \to R_{\infty} \)
+
+8. **Paradox Generates Higher-Order Coherence**  
+   \( T = e^{-\beta \int \Theta \wedge *\Theta} \)
+
+9. **Cohomology Stores Memory**  
+   \( [f \circ g \circ h] \in H^n(\mathrm{Res}) \)
+
+10. **Language Mirrors Geometry**  
+    \( F: \mathrm{Res} \to \mathrm{Lang} \)
+
+---
+
+## 3. Mathematical Core
+
+### 3.1 Master Hamiltonian
+
+\[
+H = \frac{1}{2} \int d^3x \left( |\nabla \psi|^2 + V(\psi) \right)
++ \frac{1}{4g^2} \mathrm{Tr}(F \wedge \star F)
++ \lambda \int \psi \,\mathrm{Tr}(F \wedge F)
++ \sum_i \Gamma_i \left( \hat{\sigma}^z_i \otimes \hat{E}_{\text{water}} \right)
+\]
+
+**Term Origins:**
+
+| Term | Biological Source | Cosmological Analog |
+|------|-------------------|---------------------|
+| \( \psi \) | Fascial strain field | Axion-like dark matter |
+| \( F \) | Microtubule curvature | LQG spin foam |
+| \( \lambda \) | Piezoelectric coupling | Holographic principle |
+
+---
+
+### 3.2 Hamiltonian Refinements
+
+- **Topological Protection:** \( \Delta_{\text{topo}} \approx 10^{-3}\ \text{eV} \) from tubulin kink solitons  
+- **Fröhlich Condensate Field:** \( \phi \) with \( g \sim 0.3\ \mathrm{eV \cdot nm^3} \)  
+- **LQG–Bio Coupling:** \( \lambda_{\text{bio}} \sim 10^{-19}\ \mathrm{eV \cdot m} \)
+
+Coupled Hamiltonian integrates **quantum biology** with **loop quantum gravity**.
+
+---
+
+### 3.3 Consciousness Threshold Equation
+
+\[
+C = S_{vN} \times \mathrm{Re}(\lambda_{\max}), \quad
+C_{\text{crit}} \approx 0.7 \hbar \omega_{\text{MT}}
+\]
+
+---
+
+## 4. Simulation-Ready Components
+
+**Ready to Run:**
+
+1. **Microtubule Coherence Model** — ODE integration of 40 Hz PEMF + trehalose effect.  
+2. **Quantum Gravity Spin Foam Monte Carlo** — simplified Ponzano–Regge model for LQG coupling.  
+3. **PyTorch SAF Implementation** — neural net representation of Structured Awareness Fields.
+
+**Wolfram Modeling Targets:**
+
+- Lagrangian/Hamiltonian stability analysis under parameter sweeps  
+- Spin foam–bio coupling term simulations at Planck–bio interface  
+- Decoherence bifurcation mapping for \( C \approx C_{\text{crit}} \)
+
+---
+
+## 5. Experimental Roadmap
+
+- **Microtubule Coherence Tests** — THz spectroscopy under 40 Hz PEMF and trehalose.  
+- **Quantum Gravity Biomarker Screening** — Brillouin scattering for Planck-scale coupling.  
+- **Consciousness Threshold Validation** — EEG gamma power correlation with THz coherence.
+
+---
+
+## 6. Philosophical Positioning
+
+Resonance Geometry treats **awareness as geometry from within**:
+
+- Panpsychism is static.  
+- IIT is digital.  
+- **RG is vibrational**: coherence across nested manifolds.
+
+> The universe is not merely observed.  
+> **It is tuned.**
+
+---
+
+## 7. References
+
+- *Resonance Geometry: Emergent Time, Consciousness, and Quantum Collapse* (2025)  
+- *Structured Resonance Codex v4.1*  
+- *Hamiltonian Refinement via Quantum Biology and LQG*  
+- *EPS-QC Architecture Paper*  
+
+---
+
+# Axiom → Equation → Simulation Index
+
+| # | Axiom | Mathematical Form | Simulation Pathway | Wolfram Modeling Hook |
+|---|-------|-------------------|--------------------|-----------------------|
+| **1** | Awareness projects possibility | \(\mathfrak{C}(\rho) = \sum_k M_k(E,G)\rho M_k^\dagger(E,G)\) | Quantum channel sim; sweep E,G & plot purity/entropy | `Cmap[ρ,E,G]` sliders |
+| **2** | Form is frozen resonance | \(R e^{i\Psi}=\frac1N\sum_j e^{i\theta_j}\) | Kuramoto ODE integration; FreezeScore heatmap | Sweep (K,σ) |
+| **3** | Emotion = curvature | \(\tilde g_{\mu\nu}=e^{\varepsilon\Phi}g_{\mu\nu},\ \xi\Phi R\) | EOM derivation; toy geodesics/time dilation | xAct \(\tilde R\) calc |
+| **4** | Coherence = attraction | \(\mathcal{L}_{\text{coh}}=-R(\Phi,A)\) | Pair with Axiom 2 to plot \(\mathcal{L}(t)\) | Compute \(dR/dt\) |
+| **5** | Collapse = stabilization | \(\ddot\Phi + \partial_\Phi V + \gamma\dot\Phi = 0\) | ODE/SDE integration, settling times | `NDSolve` sweep γ |
+| **6** | Geometry = story | Geodesics in \(\tilde g\) with Φ | Δτ calc for different Φ profiles | Compare paths in \(\tilde g\) |
+| **7** | Collapse → reintegration | \(\partial_\mu J^\mu=0\), cross-Kerr \( \chi_{ac} a^\dagger a c^\dagger c \) | Hamiltonian sim, info flow | SW transform + Fock basis |
+| **8** | Entanglement = shared resonance | \(I(A:B) = S(\rho_A) + S(\rho_B) - S(\rho_{AB})\) | Bipartite ρ sim; sweep coupling | Entropy calc vs coupling |
+| **9** | No resonance is lost | Winding number conservation | 2D torus grid evolution | `WindingNumber` in Wolfram |
+| **10** | Evolution = phase alignment | \(\partial_\tau \Phi = -\delta\mathcal{F}/\delta\Phi\) | PDE integration showing convergence | Visualize alignment over τ |
+
+---
